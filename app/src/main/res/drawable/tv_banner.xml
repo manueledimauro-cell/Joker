@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Banner 320x180 per Android TV / Google TV: carta "jolly" con cappello da giullare -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+    <!-- Sfondo -->
+    <path android:fillColor="#FF0B0A0F" android:pathData="M0,0 L320,0 L320,180 L0,180 Z" />
+    <!-- Carta con bordo oro -->
+    <path
+        android:fillColor="#FF15131C"
+        android:strokeColor="#FFE8B54A"
+        android:strokeWidth="4"
+        android:pathData="M118,16 L202,16 Q210,16 210,24 L210,156 Q210,164 202,164 L118,164 Q110,164 110,156 L110,24 Q110,16 118,16 Z" />
+    <!-- Cappello: punte -->
+    <path android:fillColor="#FFD7263D" android:pathData="M140,104 Q134,86 124,78 Q140,80 150,96 Z" />
+    <path android:fillColor="#FFE8B54A" android:pathData="M146,102 Q153,78 160,62 Q167,78 174,102 Z" />
+    <path android:fillColor="#FFD7263D" android:pathData="M180,104 Q186,86 196,78 Q180,80 170,96 Z" />
+    <!-- Fascia -->
+    <path android:fillColor="#FFE8B54A" android:pathData="M136,102 L184,102 L184,114 L136,114 Z" />
+    <path android:fillColor="#FFD7263D" android:pathData="M160,104 L164,108 L160,112 L156,108 Z" />
+    <!-- Sonagli -->
+    <path android:fillColor="#FFF6D88C" android:pathData="M124,78 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+    <path android:fillColor="#FFF6D88C" android:pathData="M160,62 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+    <path android:fillColor="#FFF6D88C" android:pathData="M196,78 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+    <!-- Play -->
+    <path android:fillColor="#FFF3EEE3" android:pathData="M154,124 L170,133 L154,142 Z" />
+    <!-- Semi ai lati: cuore e quadri (rossi), picche (oro) -->
+    <path android:fillColor="#FFD7263D"
+        android:pathData="M60,104 C40,90 40,72 52,70 C57,69 60,73 60,76 C60,73 63,69 68,70 C80,72 80,90 60,104 Z" />
+    <path android:fillColor="#FFD7263D"
+        android:pathData="M260,66 L276,88 L260,110 L244,88 Z" />
+    <path android:fillColor="#FFE8B54A"
+        android:pathData="M60,122 C70,132 78,138 70,144 C66,147 62,144 61,141 L64,152 L56,152 L59,141 C58,144 54,147 50,144 C42,138 50,132 60,122 Z" />
+</vector>
