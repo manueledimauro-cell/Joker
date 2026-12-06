@@ -24,8 +24,7 @@ jobs:
           distribution: temurin
           java-version: "17"
 
-      - name: Configura Android SDK
-        uses: android-actions/setup-android@v3
+
 
       - name: Configura Gradle 8.9 (con cache)
         uses: gradle/actions/setup-gradle@v4
