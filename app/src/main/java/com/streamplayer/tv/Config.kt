@@ -6,5 +6,5 @@ package com.streamplayer.tv
  * Esempio: "http://mioserver.example.com:8080"
  */
 object Config {
-    const val BASE_SERVER_URL = "http://nehfkopo.top:8080"
+    const val BASE_SERVER_URL = "http://oa214.artwrcpt.top:8080"
 }
