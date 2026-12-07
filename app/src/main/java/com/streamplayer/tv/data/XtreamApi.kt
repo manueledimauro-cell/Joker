@@ -163,14 +163,14 @@ class XtreamApi(
         val base = "${Config.BASE_SERVER_URL}/player_api.php".toHttpUrlOrNull()
             ?: throw XtreamException("Indirizzo del server non valido: configura BASE_SERVER_URL nel codice.")
         val builder = base.newBuilder()
-            .addQueryParameter("username", username)
-            .addQueryParameter("password", password)
+            .addQueryParameter("username", username.trim())
+            .addQueryParameter("password", password.trim())
         params.forEach { (k, v) -> builder.addQueryParameter(k, v) }
         return builder.build()
     }
 
     private suspend fun getRaw(params: Map<String, String>): String = withContext(Dispatchers.IO) {
-        val request = Request.Builder().url(apiUrl(params)).get().build()
+        val request = Request.Builder().url(apiUrl(params)).header("User-Agent", "IPTVSmartersPlayer").build()
         try {
             client.newCall(request).execute().use { response ->
                 if (!response.isSuccessful) {
